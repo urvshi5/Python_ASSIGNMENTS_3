@@ -7,7 +7,6 @@ This project contains two independent Python scripts designed to showcase fundam
 1.  Task 1: Factorial Calculator]
 2.  Task 2: Math Module Calculator
 
----
 
 ## Task 1: Factorial Calculator
 
@@ -51,35 +50,3 @@ This script demonstrates the use of Python's built-in `math` module to perform s
     -   Uses a `try-except` block to catch `ValueError` if the input is not a valid number.
     -   Includes specific checks for mathematical domain errors before performing calculations (e.g., preventing square roots of negative numbers).
 
-### How to Run
-
-1.  Open your terminal or command prompt.
-2.  Navigate to the directory where the file is saved.
-3.  Execute the script with the following command:
-    ```bash
-    python math_module_calculator.py
-    ```
-
-### Example Usage
-
-**Valid Positive Number:**
-```
-Please enter a number for calculations: 25
-------------------------------
-Calculations for the number: 25.0
-------------------------------
-Square root: 5.0
-Natural logarithm (base e): 3.2188758248682006
-Sine (treating 25.0 as radians): -0.13235175009777142
-```
-
-**Valid Negative Number (to show domain handling):**
-```
-Please enter a number for calculations: -9
-------------------------------
-Calculations for the number: -9.0
-------------------------------
-Square root: Not defined for negative numbers.
-Natural logarithm: Not defined for zero or negative numbers.
-Sine (treating -9.0 as radians): -0.4121184852417566
-```
